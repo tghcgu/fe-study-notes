@@ -1,0 +1,110 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="基本情報技術者試験 科目Bの擬似言語と情報セキュリティを、操作できる3D図解で学習。"><title>科目B 立体トレース | 基本情報技術者試験</title><style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth}body{margin:0;background:#0b1020;color:#edf3ff;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#83f2d0;text-underline-offset:.25em}button,input{font:inherit}button{border:1px solid #435573;background:#1a2842;color:#e8f0fe;border-radius:9px;padding:.52rem .78rem;cursor:pointer}button:hover:not(:disabled){border-color:#81f2cf}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffcb77;outline-offset:3px}.top{border-bottom:1px solid #293550;padding:13px max(5vw,18px);display:flex;justify-content:space-between;align-items:center;gap:8px}.top a{color:#edf3ff;text-decoration:none;font-weight:800}.top a span{color:#86ebd0}.pill,.eyebrow{font:700 .72rem/1.5 system-ui;letter-spacing:.14em;color:#91ebd3}.pill{border:1px solid #405571;padding:.3rem .55rem;border-radius:20px;text-align:center}main{max-width:1180px;padding:0 20px;margin:auto}.intro{padding:clamp(40px,6vw,78px) 0 36px;background:radial-gradient(ellipse at 75% 15%,#1a294470,transparent 60%)}h1,h2,h3,h4,p{margin:0}h1{font-size:clamp(2.6rem,7.1vw,5.2rem);line-height:1.12;letter-spacing:-.06em;margin:10px 0 18px}h1 em{font-style:normal;color:#83f2d0}.intro>p:not(.eyebrow),.muted,.goal,.resources p{color:#b7c5df}.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.facts>*{border:1px solid #334265;background:#121d34;border-radius:7px;padding:4px 10px;font-size:.83rem}.sectionhead,.panelhead{display:flex;align-items:center;justify-content:space-between;gap:8px}.sectionhead span{font-size:.84rem;color:#b7c5df}nav{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0 12px}nav button[aria-pressed=true],#next:not(:disabled){background:#83f2d0;color:#102b28;border-color:#83f2d0;font-weight:750}.lab{display:grid;grid-template-columns:1.45fr 1fr;gap:12px}.panel{border:1px solid #344363;background:#141e34;border-radius:15px;padding:clamp(14px,2.2vw,24px);min-width:0}.small{font-size:.82rem;white-space:nowrap}.goal,.muted{font-size:.88rem;margin-top:4px}#viewport{--yaw:-12deg;min-height:214px;margin-top:12px;display:grid;place-items:center;overflow:hidden;perspective:680px;border:1px solid #344768;border-radius:11px;background:radial-gradient(ellipse at 50% 45%,#253b5c,#0a1222 76%);position:relative}#viewport:before{content:"";position:absolute;inset:5% -15% -5%;transform:rotateX(61deg) translateY(38%);background:linear-gradient(#40567550 1px,transparent 1px),linear-gradient(90deg,#40567550 1px,transparent 1px);background-size:24px 24px;pointer-events:none}#scene{position:relative;width:100%;display:flex;justify-content:center;align-items:center;gap:clamp(5px,1.8vw,16px);padding:24px 7px;transform-style:preserve-3d;transform:rotateX(16deg) rotateY(var(--yaw));transition:transform .22s ease}.tile{--size:clamp(32px,7.5vw,66px);width:var(--size);min-height:var(--size);display:grid;place-items:center;align-content:center;line-height:1.22;position:relative;isolation:isolate;transform-style:preserve-3d;border-radius:6px;background:linear-gradient(150deg,#375780,#213757);border:1px solid #6b89ad;color:#fff;box-shadow:0 10px 20px #0008;transition:transform .25s ease;text-align:center;padding:3px;font-size:clamp(.68rem,2.3vw,1.18rem);font-weight:800}.tile:before,.tile:after{content:"";position:absolute;z-index:-1;background:#213756;pointer-events:none}.tile:before{top:0;bottom:0;width:12px;right:0;transform-origin:right;transform:rotateY(90deg);background:#1d2b49}.tile:after{left:0;right:0;bottom:0;height:12px;transform-origin:bottom;transform:rotateX(-90deg);background:#101d34}.tile small{display:block;font-size:.64rem;color:#cddaff;margin-top:3px}.tile.active{background:#fbd078;color:#291d09;border-color:#ffecb7;transform:translate3d(0,-9px,24px)}.tile.done{background:#83f2d0;color:#082c22;border-color:#c2ffe9}.tile.active small,.tile.done small{color:#253d39}.tile.dim{opacity:.49}.security .tile{width:clamp(65px,18vw,112px)}.sceneArrow{color:#91ebd3;font-weight:900}.flat #scene{transform:none}.flat .tile{transform:none}.flat .tile:before,.flat .tile:after,.flat#viewport:before{display:none}.rotation{display:flex;align-items:center;gap:8px;margin-top:8px;color:#b7c5df;font-size:.8rem}.rotation input{max-width:120px}input[type=range]{accent-color:#83f2d0}.narration{margin:9px 0 12px;padding:9px 11px;border-left:3px solid #83f2d0;background:#10182d;min-height:3.3rem}.transport{display:flex;gap:6px;flex-wrap:wrap}.transport button{font-size:.84rem}.progress{display:flex;align-items:center;gap:12px;margin-top:7px;font-size:.76rem;color:#b7c5df}.progress input{flex:1;min-width:30px}.codepanel ol{padding-left:2.2rem;margin:12px 0 15px;font: .82rem/1.7 ui-monospace,monospace}.codepanel li{padding:3px 4px;border-radius:5px;white-space:pre-wrap;overflow-wrap:anywhere}.codepanel li::marker{color:#a7badb}.codepanel li.current{background:#fbd078;color:#291d09;font-weight:700}.codepanel li.current::marker{color:#fbd078}dl{display:flex;flex-wrap:wrap;gap:7px;margin:6px 0 0}dl div{background:#0e172a;border:1px solid #344363;border-radius:8px;padding:5px 8px;font:.8rem/1.5 ui-monospace,monospace;overflow-wrap:anywhere}dt{color:#b7c5df}dd{margin:0;font-weight:700}.quiz{margin-top:12px}#answers{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}#feedback{margin-top:8px;min-height:1.65em}.quiz button.correct{border-color:#83f2d0;color:#83f2d0}.quiz button.wrong{border-color:#ffcb77;color:#ffcb77}.resources{margin:36px 0}.resources p{margin:5px 0}footer{border-top:1px solid #293550;text-align:center;color:#b7c5df;padding:17px;font-size:.82rem}@media(max-width:760px){.lab{grid-template-columns:1fr}.desktop{display:none}#viewport{min-height:175px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}@media(max-width:370px){#scene{gap:3px;padding-inline:5px}.tile{--size:29px}.security .tile{min-width:0;width:51px;overflow-wrap:anywhere}.security .sceneArrow{font-size:.7rem}}
+</style></head><body>
+<header class="top"><a href="#">▦ &nbsp; 科目B <span>立体トレース</span></a><span class="pill">FE / INTERACTIVE LAB</span></header>
+<main><section class="intro"><p class="eyebrow">基本情報技術者試験 · 科目B</p><h1>コードの動きが、<br><em>目で追える。</em></h1><p>擬似言語を一行ずつ実行して、配列や変数がどう変わるかを見てみよう。<br class="desktop"> まずは「次へ」。実行する前に、次に何が起こるか予想すると身につきます。</p><div class="facts"><span><b>20問</b> ／100分</span><span>擬似言語 ＋ 情報セキュリティ</span><a href="https://www.ipa.go.jp/shiken/kubun/fe.html">IPA 試験情報 ↗</a></div></section>
+<section aria-label="3D学習ラボ"><div class="sectionhead"><h2>3D学習ラボ</h2><span>レッスンを選ぶ</span></div><nav id="lessons" aria-label="レッスン"></nav>
+<div class="lab"><article class="visual panel"><div class="panelhead"><div><p id="category" class="eyebrow"></p><h3 id="lessonTitle"></h3></div><button id="mode" class="small" aria-pressed="false">2D表示</button></div><p id="goal" class="goal"></p>
+<div id="viewport" aria-label="実行状態の図"><div id="scene"></div></div>
+<div class="rotation"><label for="angle">視点を回す</label><input id="angle" type="range" min="-38" max="38" value="-12"><span id="angleText">−12°</span></div>
+<div id="narration" class="narration" aria-live="polite"></div>
+<div class="transport"><button id="prev" aria-label="前のステップ">← 前へ</button><button id="next">次へ →</button><button id="play" aria-pressed="false">▶ 自動</button><button id="reset">最初から</button></div>
+<label class="progress"><span id="count"></span><input id="step" type="range" min="0" value="0" aria-label="ステップを選ぶ"></label></article>
+<aside class="panel codepanel"><p class="eyebrow">READ THE TRACE</p><h3 id="codeTitle">擬似言語</h3><p id="hint" class="muted"></p><ol id="code"></ol><h4 id="varsTitle">現在の状態</h4><dl id="vars"></dl></aside></div>
+<article class="panel quiz"><p class="eyebrow">CHECK YOUR UNDERSTANDING</p><h2>1問チェック</h2><p id="question"></p><div id="answers"></div><p id="feedback" aria-live="polite"></p></article></section>
+<section class="resources"><h2>次は本試験形式で</h2><p>このサイトで動きをつかんだら、IPAの公開問題で、擬似言語の続きを自分で追ってみましょう。このサイトの問題はオリジナルです。</p><a href="https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/">IPAの公開問題・解答例 ↗</a></section></main>
+<footer>科目B 立体トレース　｜　非公式の学習教材</footer><script>
+"use strict";
+const F=(line,text,values,active=[],done=[],vars={},labels)=>({line,text,values,active,done,vars,labels});
+const quiz=(q,a,i,why)=>({q,a,i,why});
+const lessons=[];
+{
+ const a=[3,7,2,6,9], frames=[F(1,"合計を 0 にしてから、配列の先頭に進みます。",a,[],[],{合計:0})];
+ let sum=0; a.forEach((n,i)=>{const done=a.slice(0,i).map((_,j)=>j);
+ frames.push(F(2,"添字 i が "+(i+1)+" に進みます。",a,[i],done,{i:i+1,合計:sum}));
+ frames.push(F(3,"A["+(i+1)+"] の "+n+" を足すと、合計は "+(sum+n)+"。",a,[i],done,{i:i+1,"A[i]":n,合計:sum+=n}));});
+ frames.push(F(5,"全要素を足したので、合計 "+sum+" を返します。",a,[],[0,1,2,3,4],{戻り値:sum}));
+ lessons.push({name:"配列とループ",goal:"添字は箱の番号。値とは別物です。この例は 1 番から始めます。",code:["合計 ← 0","for (i を 1 から 5 まで 1 ずつ増やす)","  合計 ← 合計 + A[i]","endfor","return 合計"],frames,q:quiz("3回目の加算が終わった直後、合計はいくつ？",["10","12","18"],1,"3＋7＋2＝12。添字 3 は箱の番号で、中身は 2 です。")});
+}
+{
+ const a=[4,9,2,7,5], target=7, frames=[F(1,"先頭から、目的の値 7 があるか調べます。",a,[],[],{探す値:target})];
+ for(let i=0;i<a.length;i++){frames.push(F(2,"A["+(i+1)+"] は "+a[i]+"。"+(a[i]===target?"7 と一致しました。":"7 ではないので次へ。"),a,[i],[],{i:i+1,"A[i]":a[i],探す値:target}));
+ if(a[i]===target){frames.push(F(3,"返すのは値 7 ではなく、その添字 "+(i+1)+" です。",a,[],[i],{戻り値:i+1}));break;}}
+ lessons.push({name:"線形探索",goal:"並べ替えをせず、先頭から1個ずつ照合します。",code:["for (i を 1 から 5 まで 1 ずつ増やす)","  if (A[i] = 探す値)","    return i","  endif","endfor","return 0"],frames,q:quiz("この配列から 7 を探すと、戻り値は？",["2","4","7"],1,"7 は4番目の箱にあります。ここでは箱の番号を返します。")});
+}
+{
+ const a=[2,5,8,12,16,23,38], target=16, frames=[F(1,"小さい順に並んだ配列の全体を候補にします。",a,[],[],{左:1,右:7,探す値:target})];
+ let l=1,r=a.length; const dim=()=>a.map((_,i)=>i).filter(i=>i+1<l||i+1>r);
+ while(l<=r){const m=Math.floor((l+r)/2),val=a[m-1];
+ frames.push({...F(3,"範囲 "+l+"〜"+r+" の中央は "+m+" 番。値は "+val+"。",a,[m-1],[],{左:l,右:r,中央:m,"A[中央]":val}),dim:dim()});
+ if(val===target){frames.push({...F(5,"16 と一致。見つけた添字 "+m+" を返します。",a,[],[m-1],{戻り値:m}),dim:dim()});break;}
+ if(val<target){l=m+1;frames.push({...F(7,val+" は 16 より小さいので、中央より左は候補から外します。",a,[],[],{左:l,右:r}),dim:dim()});}
+ else{r=m-1;frames.push({...F(9,val+" は 16 より大きいので、中央より右は候補から外します。",a,[],[],{左:l,右:r}),dim:dim()});}}
+ lessons.push({name:"二分探索",goal:"整列済みの配列なら、中央と比べるたびに候補を約半分にできます。",code:["左 ← 1, 右 ← 7","while (左 ≦ 右)","  中央 ← ⌊(左 + 右) ÷ 2⌋","  if (A[中央] = 探す値)","    return 中央","  elseif (A[中央] < 探す値)","    左 ← 中央 + 1","  else","    右 ← 中央 − 1","  endif","endwhile","return 0"],frames,q:quiz("最初に中央の 12 と 16 を比べたあと、次に残る添字の範囲は？",["1〜3","4〜7","5〜7"],2,"昇順で 12 < 16。中央の4番は調べ終わったので、5番から右だけを探します。")});
+}
+{
+ const a=[5,2,4,1], frames=[F(1,"隣の2個を比べ、左のほうが大きければ交換します。",[...a])];
+ for(let end=a.length;end>1;end--){for(let j=0;j<end-1;j++){const done=a.map((_,i)=>i).slice(end);
+ frames.push(F(3,a[j]+" と "+a[j+1]+" を比較。"+(a[j]>a[j+1]?"左が大きいので交換します。":"順番どおりなのでそのまま。"),[...a],[j,j+1],done,{比較位置:j+1,周回:5-end}));
+ if(a[j]>a[j+1]){[a[j],a[j+1]]=[a[j+1],a[j]];frames.push(F(4,"隣の2個を交換しました。",[...a],[j,j+1],done,{比較位置:j+1,周回:5-end}));}}
+ frames.push(F(6,"未確定の中で最大の値が、"+end+" 番目に確定しました。",[...a],[],a.map((_,i)=>i).slice(end-1),{確定した位置:end}));}
+ frames.push(F(8,"左から小さい順に並びました。",[...a],[],[0,1,2,3],{結果:a.join("・")}));
+ lessons.push({name:"バブルソート",goal:"左から隣同士を比べると、1周ごとに大きい値が右端へ移動します。",code:["for (末尾 を 4 から 2 まで 1 ずつ減らす)","  for (j を 1 から 末尾 − 1 まで増やす)","    if (A[j] > A[j + 1])","      A[j] と A[j + 1] を交換","    endif","  endfor","endfor","return A"],frames,q:quiz("最初の1周が終わった時点で、右端に確定する値は？",["1","4","5"],2,"最大値の 5 が、交換されながら右端まで移動します。")});
+}
+{
+ const pairs=[[48,18],[18,12],[12,6],[6,0]], lab=["a","b","余り"];
+ const frames=[F(1,"48 と 18 の最大公約数を求めます。",[48,18,"—"],[],[],{a:48,b:18},lab)];
+ pairs.slice(0,-1).forEach(([a,b])=>{const rem=a%b;frames.push(F(2,a+" ÷ "+b+" の余りは "+rem+"。",[a,b,rem],[2],[],{a,b,余り:rem},lab));frames.push(F(3,"元の b を a に代入します。b はまだ変わりません。",[b,b,rem],[0],[],{a:b,b,余り:rem},lab));frames.push(F(4,"余りを b に代入します。",[b,rem,rem],[1],[],{a:b,b:rem,余り:rem},lab));});
+ frames.push(F(6,"b が 0 になったので終了。残った a の 6 が最大公約数です。",[6,0,"—"],[],[0],{戻り値:6},lab));
+ lessons.push({name:"ユークリッドの互除法",goal:"余りを使うたびに b は小さくなり、0 になると止まります。",code:["while (b ≠ 0)","  r ← a mod b","  a ← b","  b ← r","endwhile","return a"],frames,q:quiz("a=18、b=12 の回を1回実行すると、次の (a, b) は？",["(18, 6)","(12, 6)","(6, 12)"],1,"18 ÷ 12 の余りは 6。a には元の b=12、b には余り 6 が入ります。")});
+}
+{
+ const labels=["利用者","認証","権限チェック","文書"];
+ const v=["閲覧者","本人確認","閲覧のみ","共有文書"];
+ const frames=[F(1,"共有文書を変更したいというリクエストが来ました。",v,[0],[],{操作:"編集"},labels),F(2,"認証が成功。誰が操作しているかが分かります。",v,[1],[],{認証:"成功"},labels),F(3,"認可で「この人が編集してよいか」を確認します。",v,[2],[1],{権限:"閲覧のみ",操作:"編集"},labels),F(4,"本人だと分かっても、編集の権限がないため拒否します。",v,[2],[1],{結果:"編集を拒否"},labels)];
+ lessons.push({name:"認証と認可",security:true,goal:"認証は「誰か」、認可は「何を許すか」。別々の判断です。",code:["共有文書の編集を要求","認証：本人かを確認","認可：その文書の編集権限を確認","編集権限なし → 拒否"],frames,q:quiz("本人確認には成功したのに、なぜ編集できなかった？",["認可で権限が足りなかった","本人確認をしていなかった","文書が暗号化されていた"],0,"本人確認と、文書を編集できるかどうかは別です。")});
+}
+const $=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x;};
+let lesson=0, at=0, timer=null, flat=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const current=()=>lessons[lesson];
+function stop(){if(timer!==null){clearInterval(timer);timer=null;}$("play").textContent="▶ 自動";$("play").setAttribute("aria-pressed","false");}
+function render(){
+ const d=current(), f=d.frames[at];
+ $("scene").classList.toggle("security",Boolean(d.security));
+ $("scene").replaceChildren();
+ f.values.forEach((x,i)=>{
+  if(d.security&&i){const arrow=el("span","›","sceneArrow");arrow.setAttribute("aria-hidden","true");$("scene").append(arrow);}
+  const tile=el("div",String(x),"tile");const flag=f.active.includes(i)?"注目":f.done.includes(i)?"確定":f.dim?.includes(i)?"候補外":"";
+  tile.classList.toggle("active",f.active.includes(i));tile.classList.toggle("done",f.done.includes(i));tile.classList.toggle("dim",Boolean(f.dim?.includes(i)));
+  const label=f.labels?.[i]??String(i+1);tile.append(el("small",label));tile.setAttribute("aria-label",label+": "+x+(flag?"、"+flag:""));tile.setAttribute("role","img");$("scene").append(tile);
+ });
+ $("narration").textContent=f.text;
+ Array.from($("code").children).forEach((li,i)=>{li.classList.toggle("current",i+1===f.line);if(i+1===f.line)li.setAttribute("aria-current","step");else li.removeAttribute("aria-current");});
+ $("vars").replaceChildren(...Object.entries(f.vars).map(([k,v])=>{const b=el("div");b.append(el("dt",k),el("dd",String(v)));return b;}));
+ $("step").max=String(d.frames.length-1);$("step").value=String(at);
+ $("count").textContent="ステップ "+(at+1)+" / "+d.frames.length;
+ $("prev").disabled=at===0;$("next").disabled=at===d.frames.length-1;
+}
+function select(i){stop();lesson=i;at=0;const d=current();
+ Array.from($("lessons").children).forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));
+ $("category").textContent=d.security?"情報セキュリティ":"アルゴリズムとプログラミング";
+ $("lessonTitle").textContent=d.name;$("goal").textContent=d.goal;
+ $("codeTitle").textContent=d.security?"判断の流れ":"擬似言語";
+ $("hint").textContent=d.security?"黄色の行がいま確認している項目です。":"黄色の行が、いま追っている処理です。";
+ $("code").replaceChildren(...d.code.map(line=>el("li",line)));
+ $("question").textContent=d.q.q;$("feedback").textContent="";
+ $("answers").replaceChildren(...d.q.a.map((s,j)=>{const b=el("button",s);b.onclick=()=>{
+  Array.from($("answers").children).forEach(x=>x.classList.remove("wrong","correct"));b.classList.add(j===d.q.i?"correct":"wrong");
+  $("feedback").textContent=j===d.q.i?"正解！ "+d.q.why:"もう一度。上のステップを動かして、値や権限を確かめてみよう。";
+ };return b;}));render();
+}
+function goto(n,manual=true){if(manual)stop();at=Math.min(Math.max(n,0),current().frames.length-1);render();}
+function mode(){const v=$("viewport");v.classList.toggle("flat",flat);$("mode").textContent=flat?"3D表示":"2D表示";$("mode").setAttribute("aria-pressed",String(flat));$("angle").disabled=flat;}
+lessons.forEach((d,i)=>{const b=el("button",d.name);b.onclick=()=>select(i);$("lessons").append(b);});
+$("next").onclick=()=>goto(at+1);$("prev").onclick=()=>goto(at-1);$("reset").onclick=()=>goto(0);
+$("step").oninput=e=>goto(Number(e.target.value));
+$("play").onclick=()=>{if(timer!==null){stop();return;}if(at===current().frames.length-1)goto(0);$("play").textContent="Ⅱ 停止";$("play").setAttribute("aria-pressed","true");timer=setInterval(()=>{goto(at+1,false);if(at===current().frames.length-1)stop();},900);};
+$("mode").onclick=()=>{flat=!flat;mode();};$("angle").oninput=e=>{const n=Number(e.target.value);$("viewport").style.setProperty("--yaw",n+"deg");$("angleText").textContent=n+"°";};
+mode();select(0);
+</script></body></html>
